@@ -96,4 +96,9 @@ footer {
   .intro-close { text-align: left; }
   .columns { grid-template-columns: 1fr; gap: 1.8rem; }
   .footer-links { order: 1; width: 100%; }
+  @media (min-width: 601px) {
+  .hero h1 {
+    transform: translateX(40px);
+  }
+}
 }
